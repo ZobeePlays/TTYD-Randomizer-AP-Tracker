@@ -117,6 +117,7 @@ SLOT_CODES =
         [1] = "0", -- Defeat Shadow Queen
         [2] = "1", -- Crystal Star Hunt
         [3] = "2", -- Defeat Bonetail
+		[4] = "3", -- Cook Recipes
         }
     },
   piecesanity =
