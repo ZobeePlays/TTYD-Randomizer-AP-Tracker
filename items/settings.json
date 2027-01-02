@@ -318,7 +318,13 @@
                 "img": "/images/tattles/Bonetail.png",
                 "codes": "goal, defeat_bonetail",
                 "inherit_codes": false
-            }
+            },
+			{
+                  "name": "Goal: Cook Recipes",
+                  "img": "images/items/Cookbook.png",
+                  "codes": "goal, recipes",
+                  "inherit_codes": false
+			}
         ]
     },
     {
